@@ -5,6 +5,12 @@
 AMMOS Instrument Toolkit (AIT) Deep Space Network (DSN) Interface
 =================================================================
 
+**Project status: no longer maintained.** This repository is archived and
+AIT-DSN is no longer actively maintained. No further releases, bug fixes, or
+security patches are planned. Before any new use, review the open
+`issues <https://github.com/NASA-AMMOS/AIT-DSN/issues>`__ and `security advisories
+<https://github.com/NASA-AMMOS/AIT-DSN/security/advisories>`__ and assess them against your deployment.
+
 AIT DSN provides APIS for connecting to spacecraft communication facilities via Consultative Committee for Space Data Systems (CCSDS) Space Link Extension (SLE) interfaces. AIT DSN supports the following interfaces:
 
 - Return All Frames (RAF) interface (v4 and v5)
